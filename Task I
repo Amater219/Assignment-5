@@ -1,0 +1,12 @@
+a = list(map(int, input().split()))
+
+min_num = 1001
+
+for x in a:
+    if x % 2 != 0 and x < min_num:
+        min_num = x
+
+if min_num == 1001:
+    print(0)
+else:
+    print(min_num)
